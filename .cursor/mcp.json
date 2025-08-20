@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "weather-local1": {
+      "command": "node",
+      "args": ["build/index.js"]
+    },
+    "mui-mcp": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@mui/mcp@latest"]
+    }
+  }
+}
+
